@@ -78,16 +78,16 @@
   ],
   "artifacts": [
     {
-      "hash": "7f693bdd31138f75afc06a323ccc6fe44e5c135d962abaad8f8a9a6c90ae32ca",
+      "hash": "be0306dc528aa9f28eb6002a297c5984264a298c98311b67ebcead9cf89a0bb2",
       "name": "game-0.0.1.jar",
       "path": "https://raw.githubusercontent.com/vanillazilla/vanguardpublish/master/normal/repo/game-0.0.1.jar",
-      "size": 6839956
+      "size": 7161190
     },
     {
-      "hash": "24b35e4d2f41c9ee828a5073326d4634e4fc32468d60c031641b979cec5c4a14",
+      "hash": "5f65ed9e6be9b5aa39fbc9e92cce2e0101595692c08c2d6fcebbbd262d4560d3",
       "name": "runelite-0.0.1.jar",
       "path": "https://raw.githubusercontent.com/vanillazilla/vanguardpublish/master/normal/repo/runelite-0.0.1.jar",
-      "size": 12974620
+      "size": 12974619
     },
     {
       "hash": "4198b0eaf090a4f25b6f7e5a59581f4314ba8c9f6cd1d13ee9d348e65ed8f707",
@@ -688,8 +688,8 @@
   ],
   "updates": [],
   "dependencyHashes": {
-    "game-0.0.1.jar": "7f693bdd31138f75afc06a323ccc6fe44e5c135d962abaad8f8a9a6c90ae32ca",
-    "runelite-0.0.1.jar": "24b35e4d2f41c9ee828a5073326d4634e4fc32468d60c031641b979cec5c4a14",
+    "game-0.0.1.jar": "be0306dc528aa9f28eb6002a297c5984264a298c98311b67ebcead9cf89a0bb2",
+    "runelite-0.0.1.jar": "5f65ed9e6be9b5aa39fbc9e92cce2e0101595692c08c2d6fcebbbd262d4560d3",
     "kotlin-stdlib-jdk8-1.8.22.jar": "4198b0eaf090a4f25b6f7e5a59581f4314ba8c9f6cd1d13ee9d348e65ed8f707",
     "kotlin-stdlib-jdk7-1.8.22.jar": "055f5cb24287fa106100995a7b47ab92126b81e832e875f5fa2cf0bd55693d0b",
     "okhttp-4.9.1.jar": "6afdd8f35f4eb60df965c290fa3acf29443fa986545113d0729b8461f6571f8f",
